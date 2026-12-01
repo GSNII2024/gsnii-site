@@ -461,6 +461,11 @@ footer { padding: 3rem 2rem; }
   .nav-right { gap: 0.4rem; }
   .lang-btn { padding: 5px 10px; }
 }
+
+/* Meniu mai vizibil */
+.nav-links{gap:2rem}.nav-links a{font-size:16px;font-weight:600;color:#fff;letter-spacing:.2px}.nav-links a.nav-cta{font-size:14.5px !important}.nav-links a:hover{color:var(--gold)}.nav-links a::after{height:2px;bottom:-4px}
+.mobile-drawer a{font-size:18px;font-weight:600}
+@media(max-width:1020px){.nav-links{gap:1.05rem}.nav-links a{font-size:14.5px}.nav-right{gap:1rem}.nav-links a.nav-cta{padding:9px 14px;font-size:13.5px !important}.nav-logo-text{font-size:13px}}
 </style>
 <style id="mobfix">@media(max-width:768px){.hero-content{grid-template-columns:1fr!important;padding:5rem 1.25rem 3.5rem!important;gap:0!important}.hero-name{font-size:clamp(2.1rem,9.5vw,2.6rem)!important;text-wrap:balance;letter-spacing:-.5px!important}.hero-pills{gap:6px!important;margin-bottom:1.4rem!important}.hero-pills>*{font-size:12.5px!important;padding:7px 12px!important}}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"GÁL S. NORBERT Î.I.","alternateName":["GÁL S. NORBERT ÎNTREPRINDERE INDIVIDUALĂ","GSNII"],"url":"https://gsnii.ro/"}</script>
 <style>.hero-pill-caen{background:var(--gold)!important;color:var(--navy-dark)!important;border-color:var(--gold)!important;font-weight:700!important}.hero-pill-caen:hover{filter:brightness(1.08)}
@@ -497,7 +502,7 @@ footer { padding: 3rem 2rem; }
 .svc-feature-name{font-family:var(--font-display);font-size:24px;font-weight:700;margin:10px 0 6px;color:#fff}
 .svc-feature p{margin:0 0 14px;max-width:640px;color:rgba(255,255,255,.85);line-height:1.55;font-size:15px}
 .svc-feature-btn{display:inline-block;background:var(--gold);color:var(--navy-dark);font-weight:700;font-size:14.5px;padding:10px 20px;border-radius:10px}
-@media(max-width:768px){.svc-feature{padding:16px 18px;margin-bottom:20px}.svc-feature-name{font-size:19px}.svc-feature p{font-size:13.5px}.svc-feature-btn{font-size:13.5px;padding:9px 16px}.svc-feature-badge{font-size:11.5px}}</style></head>
+@media(max-width:768px){.svc-feature{padding:16px 18px;margin-bottom:20px}.svc-feature-name{font-size:19px}.svc-feature p{font-size:13.5px}.svc-feature-btn{font-size:13.5px;padding:9px 16px}.svc-feature-badge{font-size:11.5px}}button,input,textarea,select{font-family:inherit}</style></head>
 <body>
 <body>
 
@@ -513,8 +518,9 @@ footer { padding: 3rem 2rem; }
     <ul class="nav-links" id="navLinks">
       <li><a href="#servicii" id="nav-servicii" onclick="navigateTo('servicii');return false;">Servicii</a></li>
       <li><a href="#preturi" id="nav-preturi" onclick="navigateTo('preturi');return false;">Prețuri</a></li>
-      <li><a href="#despre" id="nav-despre" onclick="goDespre();return false;">Despre mine</a></li>
+      <li><a href="/ghiduri.html" id="nav-ghiduri">Ghiduri</a></li>
       <li><a href="#noutati" id="nav-noutati" onclick="navigateTo('noutati');return false;">Noutăți</a></li>
+      <li><a href="#despre" id="nav-despre" onclick="goDespre();return false;">Despre mine</a></li>
       <li><a href="#contact" id="nav-cta-desktop" class="nav-cta" onclick="goContact();return false;">Contactează-mă</a></li>
     </ul>
     <div class="lang-switcher">
@@ -530,8 +536,9 @@ footer { padding: 3rem 2rem; }
 <div class="mobile-drawer" id="mobileDrawer">
   <a href="#servicii" id="drawer-servicii" onclick="navigateTo('servicii');toggleMobileMenu();return false;">Servicii</a>
   <a href="#preturi" id="drawer-preturi" onclick="navigateTo('preturi');toggleMobileMenu();return false;">Prețuri</a>
-  <a href="#despre" id="drawer-despre" onclick="goDespre();toggleMobileMenu();return false;">Despre mine</a>
+  <a href="/ghiduri.html" id="drawer-ghiduri">Ghiduri</a>
   <a href="#noutati" id="drawer-noutati" onclick="navigateTo('noutati');toggleMobileMenu();return false;">Noutăți</a>
+  <a href="#despre" id="drawer-despre" onclick="goDespre();toggleMobileMenu();return false;">Despre mine</a>
   <a href="#contact" id="drawer-contact" class="nav-cta" onclick="goContact();toggleMobileMenu();return false;">Contactează-mă</a>
 </div>
 
@@ -559,6 +566,7 @@ footer { padding: 3rem 2rem; }
         <a href="#mentiuni-pfa" onclick="openServiceDetail('mentiuni-pfa');return false;" class="hero-pill">Modificări ONRC</a>
         <a href="#declaratie-unica" onclick="openServiceDetail('declaratie-unica');return false;" class="hero-pill">Declarație Unică</a>
         <a href="/actualizare-coduri-caen.html" class="hero-pill hero-pill-caen">Actualizare CAEN</a>
+        <a href="/verificare-firma-existenta.html" class="hero-pill">Verificare firmă</a>
         <a href="#consultanta" onclick="openServiceDetail('consultanta');return false;" class="hero-pill">Consultanță</a>
       </div>
       <div class="hero-ctas">
@@ -584,6 +592,11 @@ footer { padding: 3rem 2rem; }
   <div class="caen-date"><span>termen limită</span><b>25.03.2027</b></div>
   <div class="caen-body"><div class="caen-title">Actualizarea codurilor CAEN</div><p><span class="d-full">Firma ta trebuie trecută la noua clasificare CAEN Rev. 3. Depune cererea din timp, cât Registrul Comerțului nu e încă aglomerat de ultima zi.</span><span class="d-short">Treci firma la CAEN Rev. 3 din timp, înainte de aglomerația de la final.</span></p></div>
   <span class="caen-btn">Vezi cum procedăm →</span>
+</a></div>
+<div class="caen-wrap" style="margin-top:18px"><a class="caen-card" href="/verificare-firma-existenta.html">
+  <div class="caen-date"><span>firme existente</span><b>Verificare</b></div>
+  <div class="caen-body"><div class="caen-title">Ai deja o firmă? Verificăm ce trebuie actualizat</div><p><span class="d-full">Cod CAEN, durata dreptului de folosință asupra sediului, administrator, avize și autorizații: o verificare te ferește de surprize la bancă, ANAF sau la un control.</span><span class="d-short">Cod CAEN, sediu, administrator, avize și autorizații: verifici din timp.</span></p></div>
+  <span class="caen-btn">Vezi ce verificăm →</span>
 </a></div>
 
 
@@ -660,6 +673,7 @@ footer { padding: 3rem 2rem; }
       <li><a href="#servicii">Servicii</a></li>
       <li><a href="#preturi">Prețuri</a></li>
       <li><a href="#despre">Despre mine</a></li>
+      <li><a href="/ghiduri.html">Ghiduri</a></li>
       <li><a href="#noutati">Noutăți</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -689,6 +703,7 @@ footer { padding: 3rem 2rem; }
         <a href="#onrc-bejegyzes-ev" onclick="openServiceDetail('onrc-bejegyzes-ev');return false;" class="hero-pill">ONRC módosítások</a>
         <a href="#adobevallas" onclick="openServiceDetail('adobevallas');return false;" class="hero-pill">Egységes Nyilatkozat</a>
         <a href="/caen-kodok-frissitese.html" class="hero-pill hero-pill-caen">CAEN frissítés</a>
+        <a href="/meglevo-ceg-ellenorzes.html" class="hero-pill">Cégellenőrzés</a>
         <a href="#tanacsadas" onclick="openServiceDetail('tanacsadas');return false;" class="hero-pill">Tanácsadás</a>
       </div>
       <div class="hero-ctas">
@@ -711,9 +726,14 @@ footer { padding: 3rem 2rem; }
 </section>
 
 <div class="caen-wrap"><a class="caen-card" href="/caen-kodok-frissitese.html">
-  <div class="caen-date"><span>határidő</span><b>2027.03.25.</b></div>
+  <div class="caen-date"><span>határidő</span><b>25.03.2027</b></div>
   <div class="caen-body"><div class="caen-title">A CAEN-kódok frissítése</div><p><span class="d-full">A cég tevékenységi kódjait át kell állítani az új CAEN Rev. 3 osztályozásra. Nyújtsa be a kérelmet időben, amíg a Cégbíróságot nem terheli le az utolsó nap.</span><span class="d-short">Állítsa át a kódokat a CAEN Rev. 3-ra időben, a végső tömeg előtt.</span></p></div>
   <span class="caen-btn">Így intézem →</span>
+</a></div>
+<div class="caen-wrap" style="margin-top:18px"><a class="caen-card" href="/meglevo-ceg-ellenorzes.html">
+  <div class="caen-date"><span>meglévő cégek</span><b>Ellenőrzés</b></div>
+  <div class="caen-body"><div class="caen-title">Már van cége? Ellenőrizzük, mit kell frissíteni</div><p><span class="d-full">CAEN-kód, a székhely használati jogának időtartama, ügyvezető, engedélyek: az ellenőrzés megkíméli a meglepetésektől a banknál, az ANAF-nál vagy egy ellenőrzésnél.</span><span class="d-short">CAEN-kód, székhely, ügyvezető, engedélyek: időben ellenőrizze.</span></p></div>
+  <span class="caen-btn">Mit ellenőrzünk →</span>
 </a></div>
 
 <section class="about" id="rolam">
@@ -780,6 +800,7 @@ footer { padding: 3rem 2rem; }
       <li><a href="#szolgaltatasok">Szolgáltatások</a></li>
       <li><a href="#arak">Árak</a></li>
       <li><a href="#rolam">Rólam</a></li>
+      <li><a href="/utmutatok.html">Útmutatók</a></li>
       <li><a href="#hirek">Hírek</a></li>
       <li><a href="#kapcsolat">Kapcsolat</a></li>
     </ul>
@@ -1064,6 +1085,7 @@ footer { padding: 3rem 2rem; }
       <li><a href="#servicii">Servicii</a></li>
       <li><a href="#preturi">Prețuri</a></li>
       <li><a href="#despre">Despre mine</a></li>
+      <li><a href="/ghiduri.html">Ghiduri</a></li>
       <li><a href="#noutati">Noutăți</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -1081,7 +1103,7 @@ footer { padding: 3rem 2rem; }
     <h2 class="section-title">Professzionális szolgáltatások</h2>
     <p class="section-subtitle">Tanácsadás és Cégnyilvántartási műveletek</p>
         <a class="svc-feature" href="/caen-kodok-frissitese.html">
-      <div class="svc-feature-top"><span class="svc-feature-badge">Fontos · határidő 2027.03.25.</span></div>
+      <div class="svc-feature-top"><span class="svc-feature-badge">Fontos · határidő 25.03.2027</span></div>
       <div class="svc-feature-name">CAEN-kódok frissítése</div>
       <p>A cég tevékenységi kódjait az új CAEN Rev. 3 osztályozáshoz igazítom. Nyújtsa be a kérelmet időben, a végső tömeg előtt.</p>
       <span class="svc-feature-btn">Részletek és ár →</span>
@@ -1347,6 +1369,7 @@ footer { padding: 3rem 2rem; }
       <li><a href="#szolgaltatasok">Szolgáltatások</a></li>
       <li><a href="#arak">Árak</a></li>
       <li><a href="#rolam">Rólam</a></li>
+      <li><a href="/utmutatok.html">Útmutatók</a></li>
       <li><a href="#hirek">Hírek</a></li>
       <li><a href="#kapcsolat">Kapcsolat</a></li>
     </ul>
@@ -1440,6 +1463,7 @@ footer { padding: 3rem 2rem; }
       <li><a href="#servicii">Servicii</a></li>
       <li><a href="#preturi">Prețuri</a></li>
       <li><a href="#despre">Despre mine</a></li>
+      <li><a href="/ghiduri.html">Ghiduri</a></li>
       <li><a href="#noutati">Noutăți</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -1531,6 +1555,7 @@ footer { padding: 3rem 2rem; }
       <li><a href="#szolgaltatasok">Szolgáltatások</a></li>
       <li><a href="#arak">Árak</a></li>
       <li><a href="#rolam">Rólam</a></li>
+      <li><a href="/utmutatok.html">Útmutatók</a></li>
       <li><a href="#hirek">Hírek</a></li>
       <li><a href="#kapcsolat">Kapcsolat</a></li>
     </ul>
@@ -1610,21 +1635,51 @@ footer { padding: 3rem 2rem; }
       </div>
     </div>
 
-    <div class="admin-toggle">
-      <button class="admin-btn" onclick="showAdminLogin('ro')">Administrare</button>
-    </div>
-    <div class="admin-panel" id="adminPanel-ro">
-      <h3 style="font-size:15px;font-weight:700;color:var(--navy);margin-bottom:1.5rem">Adaugă noutate nouă</h3>
-      <div class="admin-row">
-        <div class="admin-form-group"><label>Titlu (RO)</label><input type="text" id="newsTitleRo" placeholder="Titlul știrii în română..."></div>
-        <div class="admin-form-group"><label>Titlu (HU) — opțional</label><input type="text" id="newsTitleHu" placeholder="A hír címe magyarul..."></div>
+        <div class="news-alert-card reveal" id="news-cost-ro">
+      <div class="news-alert-top">
+        <div class="news-alert-icon"><svg viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+        <div>
+          <div class="news-alert-badges">
+            <span class="news-alert-badge badge-new">NOU</span>
+            <span class="news-alert-badge badge-legal">PFA · SFÂRȘIT DE AN</span>
+          </div>
+          <div class="news-alert-title">Cheltuielile PFA înainte de 31 decembrie 2026</div>
+        </div>
       </div>
-      <div class="admin-row">
-        <div class="admin-form-group"><label>Conținut (RO)</label><textarea id="newsBodyRo" placeholder="Textul știrii în română..."></textarea></div>
-        <div class="admin-form-group"><label>Conținut (HU) — opțional</label><textarea id="newsBodyHu" placeholder="A hír szövege magyarul..."></textarea></div>
-      </div>
-      <button class="btn-publish" onclick="publishNews()">Publică noutatea</button>
+      <div class="news-alert-body"><p>Mai este puțin până la finalul anului. Vezi ce cheltuieli se deduc la PFA în sistem real, ce se deduce limitat, ce nu se deduce și ce verifici până pe 31 decembrie.</p></div>
+      <a class="hero-cta" href="/optimizare-cheltuieli-pfa-2026.html">Citește articolul →</a>
     </div>
+
+    <div class="news-alert-card reveal" id="news-du-ro">
+      <div class="news-alert-top">
+        <div class="news-alert-icon"><svg viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+        <div>
+          <div class="news-alert-badges">
+            <span class="news-alert-badge badge-new">NOU</span>
+            <span class="news-alert-badge badge-legal">OBLIGAȚII FISCALE</span>
+          </div>
+          <div class="news-alert-title">Declarația Unică 2027: cine o depune și până când</div>
+        </div>
+      </div>
+      <div class="news-alert-body"><p>Ai realizat venituri în 2026 din PFA, chirii, drepturi de autor sau investiții? Termenul pentru Declarația Unică (formular 212) este 25 mai 2027. Vezi cine o depune, ce contribuții pot apărea și cum te ajut.</p></div>
+      <a class="hero-cta" href="/declaratia-unica-2027.html">Citește articolul →</a>
+    </div>
+
+    <div class="news-alert-card reveal" id="news-card-ro">
+      <div class="news-alert-top">
+        <div class="news-alert-icon"><svg viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+        <div>
+          <div class="news-alert-badges">
+            <span class="news-alert-badge badge-new">NOU</span>
+            <span class="news-alert-badge badge-legal">LEGISLAȚIE</span>
+          </div>
+          <div class="news-alert-title">Plata cu cardul, obligatorie din 2026 pentru PFA și SRL</div>
+        </div>
+      </div>
+      <div class="news-alert-body"><p>Din 1 ianuarie 2026, firmele înregistrate la Registrul Comerțului trebuie să accepte și plata prin mijloace moderne: POS, link de plată sau cod QR. Vezi cine este exceptat și cum te conformezi.</p></div>
+      <a class="hero-cta" href="/plata-cu-cardul-obligatorie-2026.html">Citește articolul →</a>
+    </div>
+
     <div class="news-grid" id="newsGrid-ro"></div>
   </div>
 </section>
@@ -1636,6 +1691,7 @@ footer { padding: 3rem 2rem; }
       <li><a href="#servicii">Servicii</a></li>
       <li><a href="#preturi">Prețuri</a></li>
       <li><a href="#despre">Despre mine</a></li>
+      <li><a href="/ghiduri.html">Ghiduri</a></li>
       <li><a href="#noutati">Noutăți</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -1663,11 +1719,11 @@ footer { padding: 3rem 2rem; }
             <span class="news-alert-badge badge-new">ÚJ</span>
             <span class="news-alert-badge badge-legal">JOGSZABÁLYI FRISSÍTÉS</span>
           </div>
-          <div class="news-alert-title">A CAEN kódok frissítése — meghosszabbított határidő: 2027. március 25.</div>
+          <div class="news-alert-title">A CAEN kódok frissítése — meghosszabbított határidő: 25.03.2027</div>
         </div>
       </div>
       <div class="news-alert-body">
-        <p>Van cége, EV-je, Î.I.-je vagy Î.F.-je? 2027. március 25-ig (a kormány meghosszabbította, eredetileg 2026. szeptember 25.) szükséges a CAEN kódok frissítése az új CAEN Rev. 3 osztályozás szerint. Az időben történő ellenőrzés segít elkerülni a torlódást.</p>
+        <p>Van cége, EV-je, Î.I.-je vagy Î.F.-je? 25.03.2027-ig (a kormány meghosszabbította, eredetileg 25.09.2026) szükséges a CAEN kódok frissítése az új CAEN Rev. 3 osztályozás szerint. Az időben történő ellenőrzés segít elkerülni a torlódást.</p>
       </div>
       <button class="hero-cta" onclick="openArticle('caen')">Teljes cikk elolvasása →</button>
     </div>
@@ -1684,7 +1740,7 @@ footer { padding: 3rem 2rem; }
               <span class="news-alert-badge badge-new">ÚJ</span>
               <span class="news-alert-badge badge-legal">JOGSZABÁLYI FRISSÍTÉS</span>
             </div>
-            <div class="news-alert-title">A CAEN kódok frissítése — meghosszabbított határidő: 2027. március 25.</div>
+            <div class="news-alert-title">A CAEN kódok frissítése — meghosszabbított határidő: 25.03.2027</div>
           </div>
         </div>
         <div class="news-alert-body">
@@ -1692,7 +1748,7 @@ footer { padding: 3rem 2rem; }
           <p>Eddig:</p>
           <div class="news-alert-date">
             <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-            2027. március 25.
+            25.03.2027
           </div>
           <p>szükséges a CAEN kódok frissítése az új CAEN Rev. 3 osztályozás szerint. Az időben történő ellenőrzés és frissítés segít elkerülni a határidő közeledtével kialakuló torlódást, és biztosítja, hogy a dokumentáció megfelelően elő legyen készítve.</p>
           <p style="font-weight:700;color:var(--navy);margin-bottom:0.6rem">Segítséget nyújtok az alábbiakban:</p>
@@ -1713,6 +1769,51 @@ footer { padding: 3rem 2rem; }
       </div>
     </div>
 
+        <div class="news-alert-card reveal" id="news-cost-hu">
+      <div class="news-alert-top">
+        <div class="news-alert-icon"><svg viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+        <div>
+          <div class="news-alert-badges">
+            <span class="news-alert-badge badge-new">ÚJ</span>
+            <span class="news-alert-badge badge-legal">EV (PFA) · ÉVVÉGE</span>
+          </div>
+          <div class="news-alert-title">Az EV (PFA) költségei december 31. előtt</div>
+        </div>
+      </div>
+      <div class="news-alert-body"><p>Már nincs sok hátra az évből. Nézze meg, mely költségek vonhatók le valós rendszerű EV (PFA)-nál, mi vonható le korlátozva, mi nem, és mit érdemes ellenőrizni december 31-ig.</p></div>
+      <a class="hero-cta" href="/koltsegek-ev-pfa-2026.html">Cikk elolvasása →</a>
+    </div>
+
+    <div class="news-alert-card reveal" id="news-du-hu">
+      <div class="news-alert-top">
+        <div class="news-alert-icon"><svg viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+        <div>
+          <div class="news-alert-badges">
+            <span class="news-alert-badge badge-new">ÚJ</span>
+            <span class="news-alert-badge badge-legal">ADÓÜGYI KÖTELEZETTSÉGEK</span>
+          </div>
+          <div class="news-alert-title">Egységes Nyilatkozat 2027: ki nyújtja be és meddig</div>
+        </div>
+      </div>
+      <div class="news-alert-body"><p>2026-ban EV (PFA)-ból, bérbeadásból, szerzői jogból vagy befektetésekből szerzett jövedelmet? Az Egységes Nyilatkozat (212-es űrlap) határideje 25.05.2027 Itt megtudja, ki köteles benyújtani, milyen járulékok keletkezhetnek, és hogyan segítek.</p></div>
+      <a class="hero-cta" href="/egyseges-nyilatkozat-2027.html">Cikk elolvasása →</a>
+    </div>
+
+    <div class="news-alert-card reveal" id="news-card-hu">
+      <div class="news-alert-top">
+        <div class="news-alert-icon"><svg viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+        <div>
+          <div class="news-alert-badges">
+            <span class="news-alert-badge badge-new">ÚJ</span>
+            <span class="news-alert-badge badge-legal">JOGSZABÁLY</span>
+          </div>
+          <div class="news-alert-title">Kötelező kártyás fizetés 2026-tól EV (PFA) és Kft. (SRL) számára</div>
+        </div>
+      </div>
+      <div class="news-alert-body"><p>01.01.2026-jétől a cégnyilvántartásban szereplő vállalkozásoknak modern fizetési módot is el kell fogadniuk: POS, fizetési link vagy QR-kód. Itt megtudja, ki mentesül, és hogyan felel meg.</p></div>
+      <a class="hero-cta" href="/kartyas-fizetes-kotelezo-2026.html">Cikk elolvasása →</a>
+    </div>
+
     <div class="news-grid" id="newsGrid-hu"></div>
   </div>
 </section>
@@ -1724,6 +1825,7 @@ footer { padding: 3rem 2rem; }
       <li><a href="#szolgaltatasok">Szolgáltatások</a></li>
       <li><a href="#arak">Árak</a></li>
       <li><a href="#rolam">Rólam</a></li>
+      <li><a href="/utmutatok.html">Útmutatók</a></li>
       <li><a href="#hirek">Hírek</a></li>
       <li><a href="#kapcsolat">Kapcsolat</a></li>
     </ul>
@@ -1750,18 +1852,18 @@ function setLang(lang) {
   document.querySelectorAll('.lang-ro').forEach(function(el) { el.classList.toggle('active', lang === 'ro'); });
   document.querySelectorAll('.lang-hu').forEach(function(el) { el.classList.toggle('active', lang === 'hu'); });
   var labels = {
-    ro: ['Servicii','Prețuri','Despre mine','Noutăți','Contactează-mă'],
-    hu: ['Szolgáltatások','Árak','Rólam','Hírek','Kapcsolatfelvétel']
+    ro: ['Servicii','Prețuri','Ghiduri','Noutăți','Despre mine','Contactează-mă'],
+    hu: ['Szolgáltatások','Árak','Útmutatók','Hírek','Rólam','Kapcsolatfelvétel']
   };
-  var navIds = ['nav-servicii','nav-preturi','nav-despre','nav-noutati','nav-cta-desktop'];
-  var drawerIds = ['drawer-servicii','drawer-preturi','drawer-despre','drawer-noutati','drawer-contact'];
+  var navIds = ['nav-servicii','nav-preturi','nav-ghiduri','nav-noutati','nav-despre','nav-cta-desktop'];
+  var drawerIds = ['drawer-servicii','drawer-preturi','drawer-ghiduri','drawer-noutati','drawer-despre','drawer-contact'];
   navIds.forEach(function(id, i) {
     var el = document.getElementById(id);
-    if (el) { el.textContent = labels[lang][i]; }
+    if (el) { el.textContent = labels[lang][i]; if (id === 'nav-ghiduri') el.href = lang === 'ro' ? '/ghiduri.html' : '/utmutatok.html'; }
   });
   drawerIds.forEach(function(id, i) {
     var el = document.getElementById(id);
-    if (el) { el.textContent = labels[lang][i]; }
+    if (el) { el.textContent = labels[lang][i]; if (id === 'drawer-ghiduri') el.href = lang === 'ro' ? '/ghiduri.html' : '/utmutatok.html'; }
   });
   if (typeof renderNews === 'function') renderNews();
 }
@@ -1882,8 +1984,8 @@ function renderNews() {
   var gridRo = document.getElementById('newsGrid-ro');
   var gridHu = document.getElementById('newsGrid-hu');
   if (!news.length) {
-    var emptyRo = '<div class="news-empty">Nu mai există alte noutăți momentan.</div>';
-    var emptyHu = '<div class="news-empty">Jelenleg nincs más hír.</div>';
+    var emptyRo = '';
+    var emptyHu = '';
     if (gridRo) gridRo.innerHTML = emptyRo;
     if (gridHu) gridHu.innerHTML = emptyHu;
     return;
