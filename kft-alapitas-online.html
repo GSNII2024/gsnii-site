@@ -71,12 +71,13 @@ footer a{color:var(--gold);text-decoration:none}
 .tm{background:#fff;border:1px solid rgba(12,40,79,.12);border-radius:14px;padding:20px 22px;max-width:760px}.tm-head{font-weight:700;color:var(--navy);font-size:17px;margin-bottom:14px}.tm-steps{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}.tm-s{flex:1 1 120px;background:var(--gold-light);border:1px solid var(--gold-dim);border-radius:10px;padding:12px;text-align:center;line-height:1.35}.tm-s b{display:block;font-size:22px;color:var(--navy)}.tm-s span{font-size:13px;color:var(--muted)}.tm-tot{background:var(--navy);border-color:var(--navy)}.tm-tot b{color:var(--gold)}.tm-tot span{color:rgba(255,255,255,.75)}.tm-plus{align-self:center;font-size:20px;font-weight:700;color:var(--navy)}.tm-note{margin:14px 0 0;font-size:14px;color:var(--muted)}.tm-warn{display:flex;gap:12px;align-items:flex-start;margin-top:14px;background:#fff6e0;border-left:4px solid #e0a800;border-radius:0 10px 10px 0;padding:12px 14px}.tm-warn span{font-size:18px;line-height:1.4}.tm-warn p{margin:0;font-size:14.5px}@media(max-width:640px){.tm-plus{display:none}.tm-s{flex:1 1 100%;display:flex;align-items:center;gap:14px;text-align:left}.tm-s b{font-size:20px;min-width:74px}}
 .lang{border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:4px 10px;font-weight:700;letter-spacing:.5px}
 @media(max-width:640px){.nav-links a.lang{display:inline-block!important}}
-button,input,textarea,select{font-family:inherit}footer p{margin-left:auto;margin-right:auto}</style>
+button,input,textarea,select{font-family:inherit}footer p{margin-left:auto;margin-right:auto}
+@media(max-width:640px){.nav-links a.home{display:inline-block!important;font-size:0!important;padding:5px 10px;border:1px solid rgba(255,255,255,.35);border-radius:8px}.nav-links a.home::before{content:"\2302";font-size:21px;line-height:1;color:#fff}.nav-links a.home:hover::before{color:var(--gold)}}</style>
 </head>
 <body>
 <nav><div class="nav-in">
   <a class="brand" href="/"><img src="hero_logo_flat.png" alt="GÁL S. NORBERT Î.I. logó"><span>GÁL S. NORBERT Î.I.</span></a>
-  <div class="nav-links"><a href="/#servicii">Szolgáltatások</a><a href="/#preturi">Árak</a><a href="/utmutatok.html">Útmutatók</a><a href="/#contact">Kapcsolat</a><a class="lang" href="/infiintare-srl-online.html">RO</a><a class="btn" href="/#contact">Időpontfoglalás</a></div>
+  <div class="nav-links"><a class="home" href="/" aria-label="Főoldal">Főoldal</a><a href="/#servicii">Szolgáltatások</a><a href="/#preturi">Árak</a><a href="/utmutatok.html">Útmutatók</a><a href="/#contact">Kapcsolat</a><a class="lang" href="/infiintare-srl-online.html">RO</a><a class="btn" href="/#contact">Időpontfoglalás</a></div>
 </div></nav>
 
 <header class="hero"><div class="wrap">
@@ -146,7 +147,7 @@ button,input,textarea,select{font-family:inherit}footer p{margin-left:auto;margi
 
 <section>
   <h2>Gyakori kérdések</h2>
-  <details><summary>Kell valahová utaznom?</summary><p>Nem. Online dolgozom az egész országból érkező ügyfelekkel. A személyes találkozók előzetes egyeztetés alapján zajlanak a Valea Pomilor-i székhelyen (Szilágy megye) vagy Kolozsváron (Cluj-Napoca).</p></details>
+  <details><summary>Kell valahová utaznom?</summary><p>Nem. Online dolgozom az egész országból érkező ügyfelekkel. A személyes találkozók előzetes egyeztetés alapján zajlanak a mocsolyai székhelyen (Szilágy megye) vagy Kolozsváron (Cluj-Napoca).</p></details>
   <details><summary>Mennyi ideig tart egy Kft. alapítása?</summary><p>A törvényes határidő 1 munkanap az elbírálásra, plusz 2 munkanap a dokumentumok kiadására, vagyis összesen 3 munkanap a teljes dosszié benyújtásától számítva.</p></details>
   <details><summary>Lehet a társaság székhelye lakásban?</summary><p>Igen, haszonkölcsön- vagy bérleti szerződéssel és szükség esetén a tulajdonosi társulás hozzájárulásával.</p></details>
   <details><summary>Kft. vagy EV?</summary><p>Az EV egyszerűbb és olcsóbb elindítani; a Kft. elválasztja a cég vagyonát a személyes vagyontól. Segítek a tevékenységének megfelelően választani.</p></details>
@@ -177,5 +178,6 @@ button,input,textarea,select{font-family:inherit}footer p{margin-left:auto;margi
 </footer>
 <script>try{localStorage.setItem('gsnii_lang','hu')}catch(e){}</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "17d13292bf3243ed90fe72eebf108a97"}'></script><!-- End Cloudflare Web Analytics -->
+<script>(function(){try{var r=document.referrer,s=false;try{s=r&&new URL(r).origin===location.origin}catch(e){}if(s)return;history.replaceState({gsnii:"entry"},"",location.href);history.pushState({gsnii:"page"},"",location.href);window.addEventListener("popstate",function(e){if(e.state&&e.state.gsnii==="entry"){location.replace("/")}})}catch(e){}})();</script>
 </body>
 </html>

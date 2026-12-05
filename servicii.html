@@ -325,6 +325,7 @@ footer { background: var(--navy-dark); border-top: 1px solid rgba(225,195,64,0.1
   </a>
   <div class="nav-right">
     <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" id="nav-acasa">Acasă</a></li>
       <li><a href="servicii.html" id="nav-servicii">Servicii</a></li>
       <li><a href="preturi.html" id="nav-preturi">Prețuri</a></li>
       <li><a href="index.html#despre" id="nav-despre">Despre mine</a></li>
@@ -342,6 +343,7 @@ footer { background: var(--navy-dark); border-top: 1px solid rgba(225,195,64,0.1
 </nav>
 
 <div class="mobile-drawer" id="mobileDrawer">
+  <a href="index.html" id="drawer-acasa" onclick="toggleMobileMenu()">Acasă</a>
   <a href="servicii.html" id="drawer-servicii" onclick="toggleMobileMenu()">Servicii</a>
   <a href="preturi.html" id="drawer-preturi" onclick="toggleMobileMenu()">Prețuri</a>
   <a href="index.html#despre" id="drawer-despre" onclick="toggleMobileMenu()">Despre mine</a>
@@ -491,6 +493,8 @@ function setLang(lang) {
     ro: ['Servicii','Prețuri','Despre mine','Noutăți','Contactează-mă'],
     hu: ['Szolgáltatások','Árak','Rólam','Hírek','Kapcsolatfelvétel']
   };
+  var homeLbl = lang === 'hu' ? 'Főoldal' : 'Acasă';
+  ['nav-acasa','drawer-acasa'].forEach(function(id){var e=document.getElementById(id);if(e)e.textContent=homeLbl;});
   var navIds = ['nav-servicii','nav-preturi','nav-despre','nav-noutati','nav-cta-desktop'];
   var drawerIds = ['drawer-servicii','drawer-preturi','drawer-despre','drawer-noutati','drawer-contact'];
   navIds.forEach(function(id, i) {
@@ -617,5 +621,6 @@ renderNews();
   }
 })();
 </script>
+<script>(function(){try{var r=document.referrer,s=false;try{s=r&&new URL(r).origin===location.origin}catch(e){}if(s)return;history.replaceState({gsnii:"entry"},"",location.href);history.pushState({gsnii:"page"},"",location.href);window.addEventListener("popstate",function(e){if(e.state&&e.state.gsnii==="entry"){location.replace("/")}})}catch(e){}})();</script>
 </body>
 </html>

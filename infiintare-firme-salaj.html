@@ -81,12 +81,13 @@ footer a{color:var(--gold);text-decoration:none}
 .cmp-t th{background:var(--navy);color:#fff;padding:10px 12px;font-size:15px;text-align:left}
 .cmp-t td{padding:11px 12px;vertical-align:top;border-bottom:1px solid rgba(12,40,79,.08);line-height:1.4}
 .cmp-t td:first-child{font-weight:700;color:var(--navy);width:30%;font-size:13px;background:#faf8f2}
-.cmp-t .off{display:none}}button,input,textarea,select{font-family:inherit}footer p{margin-left:auto;margin-right:auto}</style>
+.cmp-t .off{display:none}}button,input,textarea,select{font-family:inherit}footer p{margin-left:auto;margin-right:auto}
+@media(max-width:640px){.nav-links a.home{display:inline-block!important;font-size:0!important;padding:5px 10px;border:1px solid rgba(255,255,255,.35);border-radius:8px}.nav-links a.home::before{content:"\2302";font-size:21px;line-height:1;color:#fff}.nav-links a.home:hover::before{color:var(--gold)}}</style>
 </head>
 <body>
 <nav><div class="nav-in">
   <a class="brand" href="/"><img src="hero_logo_flat.png" alt="Logo GÁL S. NORBERT Î.I."><span>GÁL S. NORBERT Î.I.</span></a>
-  <div class="nav-links"><a href="/#servicii">Servicii</a><a href="/#preturi">Prețuri</a><a href="/ghiduri.html">Ghiduri</a><a href="/#contact">Contact</a><a class="lang" href="/cegalapitas-szilagy.html">HU</a><a class="btn" href="/#contact">Programare</a></div>
+  <div class="nav-links"><a class="home" href="/" aria-label="Acasă">Acasă</a><a href="/#servicii">Servicii</a><a href="/#preturi">Prețuri</a><a href="/ghiduri.html">Ghiduri</a><a href="/#contact">Contact</a><a class="lang" href="/cegalapitas-szilagy.html">HU</a><a class="btn" href="/#contact">Programare</a></div>
 </div></nav>
 
 <header class="hero"><div class="wrap">
@@ -181,5 +182,6 @@ bs.forEach(function(b){b.onclick=function(){var i=+b.dataset.i,k=sel.indexOf(i);
 </footer>
 <script>try{localStorage.setItem('gsnii_lang','ro')}catch(e){}</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "17d13292bf3243ed90fe72eebf108a97"}'></script><!-- End Cloudflare Web Analytics -->
+<script>(function(){try{var r=document.referrer,s=false;try{s=r&&new URL(r).origin===location.origin}catch(e){}if(s)return;history.replaceState({gsnii:"entry"},"",location.href);history.pushState({gsnii:"page"},"",location.href);window.addEventListener("popstate",function(e){if(e.state&&e.state.gsnii==="entry"){location.replace("/")}})}catch(e){}})();</script>
 </body>
 </html>
